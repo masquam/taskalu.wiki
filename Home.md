@@ -12,6 +12,8 @@ taskalu is a tiny Windows Desktop task managemnet application.
 In full text search, just the last one character cannot be searched due to the logic for support of Japanese.
 It requires .NET Framework 4.6.1.
 
+![tasks window](images/taskalusample1.png)
+![task detail window](images/taskalusample2.png)
 
 taskalu（たすかる）は小さなタスク管理用Windowsデスクトップアプリケーションです。
 
