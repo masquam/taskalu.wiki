@@ -10,11 +10,12 @@ taskalu（たすかる）は小さなタスク管理用Windowsデスクトップ
 - メニューを日本語と英語に対応
 
 ※全文検索にて、日本語検索ロジックの関係で、最後の１文字だけの検索は行えません。
-※.NET Framework 4.6.1が必要です。taskalu is a tiny Windows Desktop task managemnet application.
-
+※.NET Framework 4.6.1が必要です。
 
 ![tasks window](images/taskalusample1.png)
 ![task detail window](images/taskalusample2.png)
+
+taskalu is a tiny Windows Desktop task managemnet application.
 
 - status, priority management
 - due date management with coloring
